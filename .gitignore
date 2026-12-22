@@ -1,0 +1,12 @@
+# Personal listening data written by the script
+replays.json
+replays.json.tmp
+replays.csv
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
